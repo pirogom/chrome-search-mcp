@@ -1,5 +1,7 @@
 # Chrome Search MCP (for Claude Code + oMLX / Local LLMs)
 
+> **Language:** **한국어** | [English](README.en.md)
+
 **Chrome Search MCP**는 로컬 LLM(oMLX 등)을 연결한 **Claude Code** 환경에서 실제 크롬 브라우저를 통해 웹 검색(`web_search`)과 웹 페이지 본문 추출(`web_fetch`)을 수행할 수 있도록 해주는 **Go 기반 MCP 서버 (`Streamable HTTP` / `SSE` / `stdio`)**와 **Manifest V3 크롬 익스텐션**입니다.
 
 ## 권장 아키텍처 (서버 Mac + 클라이언트 PC 분리 구성)
