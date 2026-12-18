@@ -1,0 +1,12 @@
+# Build outputs
+dist/
+*.exe
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local isolated Chrome profile (if created inside repo)
+.chrome-search-mcp-profile/
